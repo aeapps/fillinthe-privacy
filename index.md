@@ -26,7 +26,7 @@ This policy explains what information *Fill in the*, our word and phrase puzzle 
 
 **Signing in with Google or Apple.** This is optional and keeps your progress across devices. If you sign in, Firebase Authentication keeps the email address from that account, and with Google, the name and profile photo link on it too. We use these only to sign you in. The game never shows them on a leaderboard. If you use Apple's Hide My Email, we receive Apple's relay address instead of your own.
 
-**Private groups.** You can join a private group with a code from its organizer. Your account is then added to the group's member list, and the other members see your username and your points for the group's period.
+**Private groups.** You can join a private group with a code from its organizer. Your account is then added to the group's member list, and the other members see your username, your points for the group's current period, and your points since you joined.
 
 **Ads.** The game shows a banner ad while you play, and you can choose to watch video ads for 5,000 bonus points each. The Ads section below explains what the ad service uses.
 
@@ -78,7 +78,7 @@ If you delete the game, the copy on your phone is removed, but your account stay
 
 ## How to delete your information
 
-The game does not have a delete button yet. To delete your information, email us at accessible.ethical@proton.me with your username, or the email address you signed in with. We will delete your account, progress, and username, remove you from leaderboards and groups, and reply to confirm within 30 days.
+The game does not have a delete button. To delete your information, email us at accessible.ethical@proton.me with your username, or the email address you signed in with. We will delete your account, progress, and username, remove you from leaderboards and groups, and reply to confirm within 30 days.
 
 If you never chose a username or signed in, your account holds only game progress under a random ID, and we may not be able to tell which account is yours.
 
@@ -92,7 +92,7 @@ You can change your username at any time on the Profile screen. Deleting the gam
 
 Wherever you live, you can ask us what information we hold about you, and ask us to correct or delete it. Email accessible.ethical@proton.me, and we will reply within 30 days.
 
-**European Economic Area and United Kingdom.** You also have the right to get a copy of your information in a portable form, to restrict or object to how we use it, and to complain to your local data protection authority. Accessible Ethical Apps LLC is responsible for your information. We use it to provide the game you chose to play, and we show ads because they keep the game free, which is our legitimate interest.
+**European Economic Area and United Kingdom.** You also have the right to get a copy of your information in a portable form, to restrict or object to how we use it, and to complain to your local data protection authority. Accessible Ethical Apps LLC is responsible for your information. We use it to provide the game you chose to play, and we show ads because they keep the game free.
 
 **California.** You can ask to know what personal information we hold, and ask us to correct or delete it, and we will not treat you differently for asking. We do not sell your information for money. The personalized ads described above may count as "sharing" for targeted advertising under California law. You can limit this with your phone's ad settings, described in the Ads section.
 
