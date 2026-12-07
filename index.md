@@ -45,12 +45,13 @@ The This Month leaderboard and a monthly record of each ranked player's points a
 - how you use the app and the ads, such as app launches, taps, and video views
 - information about how the app performs, such as crashes and loading times
 
-The game asks Google for personalized ads. This means Google can use this information, along with what it already knows, to pick ads it thinks will interest you. Google uses this information under its own privacy policy at <https://policies.google.com/privacy>. Google explains how it uses information from apps like ours at <https://policies.google.com/technologies/partner-sites>.
+Before any ad loads, the game asks Google whether you need to see Google's consent form. In the European Economic Area, the UK, and Switzerland, that form asks whether Google may use your information for personalized ads. With personalized ads, Google can use this information, along with what it already knows, to pick ads it thinks will interest you. Google uses this information under its own privacy policy at <https://policies.google.com/privacy>. Google explains how it uses information from apps like ours at <https://policies.google.com/technologies/partner-sites>.
 
-The game does not show its own ad consent form. These are the choices you have today:
+These are your choices:
 
 - On Android, you can delete or reset your advertising ID, or turn off ad personalization, in your phone's settings, usually under Privacy and then Ads.
-- On iPhone and iPad, the game does not ask to track you, so Apple does not give it your device's advertising identifier.
+- Where Google requires it, you can change your ad choices at any time in Profile, Settings, Privacy choices.
+- On iPhone and iPad, the game asks Google for ads that are not personalized unless you allow the app to track you. You can change this in your iPhone's Settings, under Privacy and Security, then Tracking.
 
 ## Where your information is kept
 
@@ -92,7 +93,7 @@ You can change your username at any time on the Profile screen. Deleting the gam
 
 Wherever you live, you can ask us what information we hold about you, and ask us to correct or delete it. Email accessible.ethical@proton.me, and we will reply within 30 days.
 
-**European Economic Area and United Kingdom.** You also have the right to get a copy of your information in a portable form, to restrict or object to how we use it, and to complain to your local data protection authority. Accessible Ethical Apps LLC is responsible for your information. We use it to provide the game you chose to play, and we show ads because they keep the game free.
+**European Economic Area and United Kingdom.** You also have the right to get a copy of your information in a portable form, to restrict or object to how we use it, and to complain to your local data protection authority. Accessible Ethical Apps LLC is responsible for your information. We use it to provide the game you chose to play, and we show ads because they keep the game free. Personalized ads rely on the consent you give in Google's form.
 
 **California.** You can ask to know what personal information we hold, and ask us to correct or delete it, and we will not treat you differently for asking. We do not sell your information for money. The personalized ads described above may count as "sharing" for targeted advertising under California law. You can limit this with your phone's ad settings, described in the Ads section.
 
